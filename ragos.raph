@@ -30,7 +30,7 @@ RAND=$(openssl rand -hex 3)
 
 CLOUD_RUN_SERVICE_NAME="rafael-$RAND"
 
-DOMAIN="lootedpinay.com/category/pinay-sex-videos"
+DOMAIN="www.google.com"
 
 BUILD_DIR=$(mktemp -d)
 
