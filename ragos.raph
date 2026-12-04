@@ -3,7 +3,7 @@
 set +e
 
 # =========================================
-# SHELL DEPLOYER BY RAFAEL R. 
+# SHELL DEPLOYER BY VIRGOZKI
 # =========================================
 
 # =========================
@@ -28,7 +28,7 @@ REGION="us-central1"
 
 RAND=$(openssl rand -hex 3)
 
-CLOUD_RUN_SERVICE_NAME="rafael-$RAND"
+CLOUD_RUN_SERVICE_NAME="virgozki-$RAND"
 
 DOMAIN="www.google.com"
 
@@ -52,7 +52,7 @@ clear
 
 echo ""
 echo -e "${CYAN}=========================================${NC}"
-echo -e "${GREEN}       SHELL DEPLOYER BY RAFAEL R.${NC}"
+echo -e "${GREEN}       SHELL DEPLOYER BY VIRGOZKI${NC}"
 echo -e "${CYAN}=========================================${NC}"
 echo ""
 
@@ -424,7 +424,7 @@ cat > config.json <<EOF
       "settings": {
         "clients": [
           {
-            "password": "rafaeltv"
+            "password": "virgozki"
           }
         ]
       },
@@ -438,7 +438,7 @@ cat > config.json <<EOF
         "network": "ws",
 
         "wsSettings": {
-          "path": "/trojan-rafael?ed=2180"
+          "path": "/trojan-virgozki?ed=2180"
         }
       }
     },
@@ -459,7 +459,7 @@ cat > config.json <<EOF
 
             "level": 0,
 
-            "email": "vless-rafael"
+            "email": "vless-virgozki"
           }
         ],
 
@@ -475,7 +475,7 @@ cat > config.json <<EOF
         "network": "ws",
 
         "wsSettings": {
-          "path": "/vless-rafael?ed=2180"
+          "path": "/vless-virgozki?ed=2180"
         }
       }
     },
@@ -492,7 +492,7 @@ cat > config.json <<EOF
       "settings": {
         "method": "chacha20-ietf-poly1305",
 
-        "password": "rafaeltv",
+        "password": "virgozki",
 
         "network": "tcp,udp"
       },
@@ -506,7 +506,7 @@ cat > config.json <<EOF
         "network": "httpupgrade",
 
         "httpupgradeSettings": {
-          "path": "/httpupgrade-rafael?ed=2180"
+          "path": "/httpupgrade-virgozki?ed=2180"
         }
       }
     }
@@ -635,7 +635,7 @@ http {
             proxy_set_header Origin https://www.cloudflare.com/;
         }
 
-        location /trojan-rafael {
+        location /trojan-virgozki {
 
             proxy_pass http://127.0.0.1:10001;
 
@@ -650,7 +650,7 @@ http {
             proxy_read_timeout 86400;
         }
 
-        location /vless-rafael {
+        location /vless-virgozki {
 
             proxy_pass http://127.0.0.1:10002;
 
@@ -671,7 +671,7 @@ http {
             proxy_read_timeout 86400;
         }
 
-        location /httpupgrade-rafael {
+        location /httpupgrade-virgozki {
 
             proxy_pass http://127.0.0.1:11004;
 
@@ -835,11 +835,11 @@ echo -e "${CYAN}=========================================${NC}"
 echo ""
 
 echo -e "${GREEN}PASSWORD:${NC}"
-echo "rafaeltv"
+echo "virgozki"
 echo ""
 
 echo -e "${GREEN}PATH:${NC}"
-echo "/trojan-rafael"
+echo "/trojan-virgozki"
 echo ""
 
 echo -e "${CYAN}=========================================${NC}"
@@ -852,7 +852,7 @@ echo "15f7e8ea-7b56-45d4-93af-31f3c592fdf1"
 echo ""
 
 echo -e "${GREEN}PATH:${NC}"
-echo "/vless-rafael"
+echo "/vless-virgozki"
 echo ""
 
 echo -e "${CYAN}=========================================${NC}"
@@ -861,7 +861,7 @@ echo -e "${CYAN}=========================================${NC}"
 echo ""
 
 echo -e "${GREEN}PASSWORD:${NC}"
-echo "rafaeltv"
+echo "virgozki"
 echo ""
 
 echo -e "${GREEN}METHOD:${NC}"
@@ -869,7 +869,7 @@ echo "chacha20-ietf-poly1305"
 echo ""
 
 echo -e "${GREEN}PATH:${NC}"
-echo "/httpupgrade-rafael"
+echo "/httpupgrade-virgozki"
 echo ""
 
 echo -e "${CYAN}=========================================${NC}"
